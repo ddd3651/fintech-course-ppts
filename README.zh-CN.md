@@ -91,6 +91,7 @@
 | 2026-11-12 | 大语言模型 | [杨一兰](https://github.com/789-yu) | [PPT](./presentations/Large%20Language%20Models_%E6%9D%A8%E4%B8%80%E5%85%B0.pptx) | [PDF](./presentations/Large%20Language%20Models_%E6%9D%A8%E4%B8%80%E5%85%B0.pdf) |
 | 2026-11-12 | FinanceReasoning：金融数值推理评测 | [张海川](https://github.com/Schurfroggy) | [PPT](./presentations/session2_6_FinanceReasoning_ZhangHaichuan.pptx) | — |
 | 2026-11-12 | VTA：面向金融技术分析的时间序列推理 | [周长华](https://github.com/littleblueprince) | [PPT](./presentations/VTA_%E5%91%A8%E9%95%BF%E5%8D%8E.pptx) | — |
+| 2026-11-12 | 数字至关重要：利用专家设计的提示提升金融情感分析 | [李文奇](https://github.com/litterqi) | [PPT](./presentations/Numbers_Matter_李文奇.pptx) | — |
 | 2026-11-19 | TRE：利用测试时检索增强识别支付欺诈 | [文戈](https://github.com/Xana3x) | [PPT](./presentations/%E6%94%AF%E4%BB%98%E6%AC%BA%E8%AF%88%E6%A3%80%E6%B5%8B_TRE_%E6%96%87%E6%88%88.pptx) | [PDF](./presentations/%E6%94%AF%E4%BB%98%E6%AC%BA%E8%AF%88%E6%A3%80%E6%B5%8B_TRE_%E6%96%87%E6%88%88.pdf) |
 | 2026-11-19 | FinCon：由 AI 智能体组成的投资团队 | [邓奇翔](https://github.com/coderdeng721) | [PPT](./presentations/FinCon_%E9%82%93%E5%A5%87%E7%BF%94.pptx) | — |
 | 2026-11-19 | BacktestBench：面向自动化量化策略回测的大语言模型基准评测 | [张怡阳](https://github.com/Wanderlusteria) | [PPT](./presentations/BacktestBench_%E5%BC%A0%E6%80%A1%E9%98%B3.pptx) | [PDF](./presentations/BacktestBench_%E5%BC%A0%E6%80%A1%E9%98%B3.pdf) |
