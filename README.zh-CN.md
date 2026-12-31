@@ -39,6 +39,7 @@
 | 2026-10-08 | 生成式 AI 与资产管理 | [李国灏](https://github.com/Like-gh) | [PPT](./presentations/%E7%94%9F%E6%88%90%E5%BC%8FAI%E4%B8%8E%E8%B5%84%E4%BA%A7%E7%AE%A1%E7%90%86_%E6%9D%8E%E5%9B%BD%E7%81%8F.pptx) | — |
 | 2026-10-08 | ChatGPT 能预测股价走势吗？ | [雷娜](https://github.com/Freezingc) | [PPT](./presentations/10-08-Can%20ChatGPT%20Forecast%20Stock%20Price%20Movements-%E9%9B%B7%E5%A8%9C.pptx) | — |
 | 2026-10-08 | DPFinLLM：以差分隐私微调保护金融大语言模型 | [黄宇轩](https://github.com/Ghoti-Phantom) | [PPT](./presentations/DPFinLLM_%E9%BB%84%E5%AE%87%E8%BD%A9.pptx) | — |
+| 2026-10-08 | 使用动态集成机器学习检测财务报表欺诈 | [Maryam Lotfy Soliman](https://github.com/maryamlotfy) | [PPT](./presentations/Detecting_Financial_Statement_Fraud_Using_Dynamic_Ensemble_ML%D9%80Maryam.pptx) | — |
 | 2026-10-15 | 抵押贷款中的技术 | [王意飞](https://github.com/fsxf) | [PPT](./presentations/Technology%20in%20Mortgage%20Lending_%E7%8E%8B%E6%84%8F%E9%A3%9E.pptx) | — |
 | 2026-10-15 | x402 支付的安全风险 | [Ayman Asaad](https://github.com/AymanAsaad27) | — | [PDF](./presentations/X402-Payments-Ayman-Asaad.pdf) |
 | 2026-10-15 | KTD-Fin：从认知到行动的交易智能体评测 | [董子禛](https://github.com/tommydzz) | [PPT](./presentations/KTD-Fin_%E8%91%A3%E5%AD%90%E7%A6%9B.pptx) | — |
@@ -69,6 +70,7 @@
 | 2026-10-22 | AlphaQuanter：用于股票交易的端到端工具增强智能体强化学习框架 | [许鹏宇](https://github.com/windfleee) | [PPT](./presentations/AlphaQuanter_%E8%AE%B8%E9%B9%8F%E5%AE%87.pptx) | — |
 | 2026-10-22 | FORCE-Bench | [于洪洲](https://github.com/hongzhouyu) | [PPT](./presentations/FORCE-Bench_%E4%BA%8E%E6%B4%AA%E6%B4%B2.pptx) | — |
 | 2026-10-22 | AlphaAgentEvo：通过自演进智能体强化学习挖掘 Alpha 因子 | [曹博凯](https://github.com/Skitre) | [PPT](./presentations/AlphaAgentEvo_%E6%9B%B9%E5%8D%9A%E5%87%AF.pptx) | — |
+| 2026-10-22 | 金融智能体评测基准 | [葛东林](https://github.com/gedonglin) | [PPT](./presentations/Finance%20Agent%20Benchmark_%E8%91%9B%E4%B8%9C%E6%9E%97.pptx) | — |
 | 2026-10-29 | Alpha²：让 AI 寻找更好的股票信号 | [农权淳](https://github.com/NQC233) | [PPT](./presentations/Alpha2_%E5%86%9C%E6%9D%83%E6%B7%B3.pptx) | — |
 | 2026-10-29 | FinRpt | [许岸城](https://github.com/koenshen) | [PPT](./presentations/FinRpt-%E8%AE%B8%E5%B2%B8%E5%9F%8E.pptx) | [PDF](./presentations/FinRpt-%E8%AE%B8%E5%B2%B8%E5%9F%8E.pdf) |
 | 2026-10-29 | DeepFund：面向实时基金投资评测的基准框架 | [勾子瑭](https://github.com/ZitangGou) | [PPT](./presentations/DeepFund_%E5%8B%BE%E5%AD%90%E7%91%AD.pptx) | [PDF](./presentations/DeepFund_%E5%8B%BE%E5%AD%90%E7%91%AD.pdf) |
@@ -76,6 +78,7 @@
 | 2026-10-29 | 利用小企业银行数据进行可解释的信用风险评分 | [陆晓天](https://github.com/Luwarmth) | [PPT](./presentations/Using_Small_Business_Banking_Data_for_Explainable_Credit_Risk_Scoring_%E9%99%86%E6%99%93%E5%A4%A9.pptx) | — |
 | 2026-10-29 | BlockScan | [赵国瑞](https://github.com/defaultname8634) | [PPT](./presentations/BlockScan_%E8%B5%B5%E5%9B%BD%E7%91%9E.pptx) | [PDF](./presentations/BlockScan_%E8%B5%B5%E5%9B%BD%E7%91%9E.pdf) |
 | 2026-10-29 | SSPT | [梅子健](https://github.com/WanderMzj) | [PPT](./presentations/SSPT_%E6%A2%85%E5%AD%90%E5%81%A5.pptx) | [PDF](./presentations/SSPT_%E6%A2%85%E5%AD%90%E5%81%A5.pdf) |
+| 2026-10-29 | 用大语言模型理解结构化金融数据：欺诈检测案例研究 | [沈拓](https://github.com/plurrr) | [PPT](./presentations/LLMs_Fraud_Detection_%E6%B2%88%E6%8B%93.pptx) | [PDF](./presentations/LLMs_Fraud_Detection_%E6%B2%88%E6%8B%93.pdf) |
 | 2026-10-30 | FCMR：金融跨模态多跳推理 | [陈凯欣](https://github.com/pulito1016) | [PPT](./presentations/FCMR_Robust_Evaluation_of_Financial_Cross-Modal_Multi-Hop_Reasoning_%E9%99%88%E5%87%AF%E6%AC%A3.pptx) | — |
 | 2026-11-05 | FinAgent：面向金融交易的多模态智能体 | [张云帆](https://github.com/zhangshao04) | [PPT](./presentations/FinAgent_%E5%BC%A0%E4%BA%91%E5%B8%86.pptx) | [PDF](./presentations/FinAgent_%E5%BC%A0%E4%BA%91%E5%B8%86.pdf) |
 | 2026-11-05 | 机器学习对信贷市场的影响 | [卜夕雨](https://github.com/ahhhhhy) | [PPT](./presentations/AICredit_%E5%8D%9C%E5%A4%95%E9%9B%A8.pptx) | — |
@@ -91,6 +94,7 @@
 | 2026-11-12 | 大语言模型 | [杨一兰](https://github.com/789-yu) | [PPT](./presentations/Large%20Language%20Models_%E6%9D%A8%E4%B8%80%E5%85%B0.pptx) | [PDF](./presentations/Large%20Language%20Models_%E6%9D%A8%E4%B8%80%E5%85%B0.pdf) |
 | 2026-11-12 | FinanceReasoning：金融数值推理评测 | [张海川](https://github.com/Schurfroggy) | [PPT](./presentations/session2_6_FinanceReasoning_ZhangHaichuan.pptx) | — |
 | 2026-11-12 | VTA：面向金融技术分析的时间序列推理 | [周长华](https://github.com/littleblueprince) | [PPT](./presentations/VTA_%E5%91%A8%E9%95%BF%E5%8D%8E.pptx) | — |
+| 2026-11-12 | 数字至关重要：利用专家设计的提示提升金融情感分析 | [李文奇](https://github.com/litterqi) | [PPT](./presentations/Numbers_Matter_%E6%9D%8E%E6%96%87%E5%A5%87.pptx) | — |
 | 2026-11-19 | TRE：利用测试时检索增强识别支付欺诈 | [文戈](https://github.com/Xana3x) | [PPT](./presentations/%E6%94%AF%E4%BB%98%E6%AC%BA%E8%AF%88%E6%A3%80%E6%B5%8B_TRE_%E6%96%87%E6%88%88.pptx) | [PDF](./presentations/%E6%94%AF%E4%BB%98%E6%AC%BA%E8%AF%88%E6%A3%80%E6%B5%8B_TRE_%E6%96%87%E6%88%88.pdf) |
 | 2026-11-19 | FinCon：由 AI 智能体组成的投资团队 | [邓奇翔](https://github.com/coderdeng721) | [PPT](./presentations/FinCon_%E9%82%93%E5%A5%87%E7%BF%94.pptx) | — |
 | 2026-11-19 | BacktestBench：面向自动化量化策略回测的大语言模型基准评测 | [张怡阳](https://github.com/Wanderlusteria) | [PPT](./presentations/BacktestBench_%E5%BC%A0%E6%80%A1%E9%98%B3.pptx) | [PDF](./presentations/BacktestBench_%E5%BC%A0%E6%80%A1%E9%98%B3.pdf) |
@@ -104,6 +108,8 @@
 | 2026-11-19 | 学习隐藏风险：面向金融大语言模型的可控多轮红队测试 | [郑意腾](https://github.com/itCyberspace) | [PPT](./presentations/Learning_to_Conceal_Risk_%E9%83%91%E6%84%8F%E8%85%BE.pptx) | [PDF](./presentations/Learning_to_Conceal_Risk_%E9%83%91%E6%84%8F%E8%85%BE.pdf) |
 | 2026-11-19 | TokenScout：利用时序图学习及早识别以太坊诈骗代币 | [吴浩宇](https://github.com/nmtza) | [PPT](./presentations/TokenScout_%E5%90%B4%E6%B5%A9%E5%AE%87.pptx) | — |
 | 2026-11-19 | 金融大语言模型评测中的显式偏差考量 | [张可欣](https://github.com/ring2236) | [PPT](./presentations/session1_3_%E5%BC%A0%E5%8F%AF%E6%AC%A3.pptx) | — |
+| 2026-11-19 | FCMR：金融跨模态多跳推理 | [陈湘兰](https://github.com/chenxlyz) | [PPT](./presentations/11_19_session2_FCMR_%E9%99%88%E6%B9%98%E5%85%B0.pptx) | [PDF](./presentations/11_19_session2_FCMR_%E9%99%88%E6%B9%98%E5%85%B0.pdf) |
+| 2026-11-19 | FraudGT：用于金融欺诈检测的图 Transformer | [陈柏芝](https://github.com/bzchen1) | [PPT](./presentations/FraudGT.pptx) | — |
 | 2026-11-26 | BankerToolBench：投行业务全流程的 AI 智能体评测 | [陈智凯](https://github.com/Evil-Genus) | [PPT](./presentations/BankerToolBench_%E9%99%88%E6%99%BA%E5%87%AF.pptx) | — |
 | 2026-11-26 | 元宇宙需要做市商 | [洪达良](https://github.com/hongdaliang94-creator) | [PPT](./presentations/The_Metaverse_Needs_a_Market_Maker_%E6%B4%AA%E8%BE%BE%E8%89%AF.pptx) | [PDF](./presentations/The_Metaverse_Needs_a_Market_Maker_%E6%B4%AA%E8%BE%BE%E8%89%AF.pdf) |
 | 2026-12-03 | 面向决策的稀疏切点投资组合优化 | [谭元东](https://github.com/dwopdm) | [PPT](./presentations/Decision-focused_Sparse_Tangent_Portfolio_Optimization_%E8%B0%AD%E5%85%83%E4%B8%9C.pptx) | — |
